@@ -47,13 +47,13 @@ class MyHomePage extends StatelessWidget {
           const Padding(
             padding: EdgeInsets.all(8.0),
             child: Text(
-              'Flutter Acitvity',
+              'Carman Flutter Activity',
               style: TextStyle(color: Colors.blue, fontSize: 18),
             ),
           ),
 
           // Reliable Network Image
-          Image.asset(
+          Image.network(
             'assets/kye.jpg',
             height: 150,
             errorBuilder: (context, error, stackTrace) {
